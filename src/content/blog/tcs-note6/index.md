@@ -51,9 +51,9 @@ Blum 希望以一种抽象的方式定义计算复杂性，不依托于某个具
 
 可构造性条件可以导出另一个重要结论（这里只是简单一提，之后的笔记会更详细地讨论）：
 
-**层次定理**（时间） 如果 $t$ 时间可构造，$\tau = o(t/\log t)$，那么存在语言 $L$，$L$ 能在 $O(t)$ 时间内被判定，但不能在 $O(\tau)$ 时间内被判定。
+**层次定理**（时间）（非正式） 如果 $t$ 时间可构造，$\tau = o(t/\log t)$，那么存在语言 $L$，$L$ 能在 $O(t)$ 时间内被判定，但不能在 $O(\tau)$ 时间内被判定。
 
-**层次定理**（空间） 如果 $s$ 空间可构造，$\sigma = o(s)$，那么存在语言 $L$，$L$ 能在 $O(s)$ 空间内被判定，但不能在 $O(\sigma)$ 空间内被判定。
+**层次定理**（空间）（非正式） 如果 $s$ 空间可构造，$\sigma = o(s)$，那么存在语言 $L$，$L$ 能在 $O(s)$ 空间内被判定，但不能在 $O(\sigma)$ 空间内被判定。
 
 直观上，层次定理是说，在符合相应的可构造性条件后，$t$ 和 $o(t/\log t)$ 之间一定有语言，$s$ 和 $o(s)$ 之间一定有语言；换言之时间和空间是有效的度量，计算资源的增加会带来语言类的扩大。注意到时间带有 $\log$ 因子而空间没有，这是由于空间能重复利用而时间不能。
 
@@ -81,18 +81,17 @@ $$
 
 定义导出的直接结论是：
 
-**线性加速定理** 对任意图灵机 $M$ 和它接受的语言 $L$，如果 $t_M(n) \ge n^2$，则 $\forall c > 0$，存在图灵机 $M'$，使得 $M'$ 也接受 $L$ 并且 $\forall n, t_{M'}(n) \le c t_M(n) + O(n)$。
+**线性加速定理** 对任意图灵机 $M$ 和它接受的语言 $L$，$\forall c > 0$，存在图灵机 $M'$，使得 $M'$ 也接受 $L$ 并且 $\forall n, t_{M'}(n) \le c t_M(n) + n + 2$。
 
-**证明思路** 合并纸带的格子，比如说 $c = 1/100$ 的时候，需要加速一百倍，就把每 $100$ 个相邻的格子合成一个，新图灵机在这个新的纸带上模拟原图灵机的行为。只有原图灵机走出一个区域的时候，新图灵机才会移动一步。$O(n)$ 来自于读输入的时间开销。由于单带图灵机读输入的时间压缩起来比较困难，所以额外有 $t_M(n) \ge n^2$ 的要求，多带图灵机不需要这个条件，并且可以明确地写成 $t_{M'}(n) \le c t_M(n) + n + 2$。
+**证明思路** 合并纸带的格子，比如说 $c = 1/100$ 的时候，需要加速一百倍，就把每 $100$ 个相邻的格子合成一个，新图灵机在这个新的纸带上模拟原图灵机的行为。只有原图灵机走出一个区域的时候，新图灵机才会移动一步。注意这里的图灵机需要允许多带图灵机，单带图灵机难以压缩读输入的时间开销。
 
 注意，我们讨论复杂度类的时候一律以确定性单带图灵机为标准。单带图灵机模拟多带图灵机有平方的开销，如果多带图灵机的复杂度是 $t(n)$，那么单带图灵机的复杂度是 $O(t(n)^2)$。（如果使用两带图灵机，那么复杂度是 $O(t(n)\log t(n))$，不过单带模拟两带仍需要 $O(t(n)^2)$。）确定性图灵机模拟非确定性图灵机有指数的开销，如果非确定性图灵机复杂度为 $t(n)$，那么确定性图灵机复杂度为 $2^{O(t(n))}$。定义
 
 $$
-\mathsf{TIME}(t(n)) = \{\text{存在图灵机 } M, M \text{ 判定 } L, t_M(n) = O(t(n))\}
-$$
-
-$$
-\mathsf{NTIME}(t(n)) = \{\text{存在非确定性图灵机 } M, M \text{ 判定 } L, t_M(n) = O(t(n))\}
+\begin{aligned}
+\mathsf{TIME}(t(n)) &= \{\text{存在图灵机 } M, M \text{ 判定 } L, t_M(n) = O(t(n))\} \\
+\mathsf{NTIME}(t(n)) &= \{\text{存在非确定性图灵机 } M, M \text{ 判定 } L, t_M(n) = O(t(n))\}
+\end{aligned}
 $$
 
 为了强调确定性，$\mathsf{TIME}$ 也写作 $\mathsf{DTIME}$。
@@ -167,7 +166,16 @@ $$
 1. 传递性：$A \le_m^p B, B \le_m^p C \Rightarrow A \le_m^p C$。
 2. $\mathsf{P}$ 和 $\mathsf{NP}$ 封闭性：$A \le_m^p B$，且 $B \in \mathsf{P}$，则 $A \in \mathsf{P}$；$A \le_m^p B$，且 $B \in \mathsf{NP}$，则 $A \in \mathsf{NP}$。
 
-对于一个语言 $A$，如果 $\forall L \in \mathsf{NP}$，都有 $L \le_m^p A$，就称 $A$ 是 $\textsf{NP-hard}$ 的；如果 $A$ 既是 $\mathsf{NP}$ 的，又是 $\textsf{NP-hard}$ 的，就称 $A$ 是 $\textsf{NP-complete}$ / $\textsf{NP}$-完全的。$\textsf{NP}$-完全问题对于 $\textsf{P}$ vs $\textsf{NP}$ 非常重要，由于 $\textsf{P}$ 类对多项式时间归约封闭，$\textsf{P} = \textsf{NP} \Leftrightarrow$ 某个 $\textsf{NP}$-完全问题 $\in \textsf{P}$。后文的定理给出了第一个 $\textsf{NP}$-完全问题，成为了 $\textsf{NP}$-完全理论的起点。
+现在可以定义：
+
+$$
+\begin{aligned}
+&\textsf{NP-hard} = \{L \mid \forall A \in \textsf{NP}, A \le_m^p L\} \\
+&\textsf{NP-complete} = \textsf{NP} \cap \textsf{NP-hard}
+\end{aligned}
+$$
+
+$\textsf{NP}$-完全问题对于 $\textsf{P}$ vs $\textsf{NP}$ 非常重要，由于 $\textsf{P}$ 类对多项式时间归约封闭，$\textsf{P} = \textsf{NP} \Leftrightarrow$ 某个 $\textsf{NP}$-完全问题 $\in \textsf{P}$。后文的定理给出了第一个 $\textsf{NP}$-完全问题，成为了 $\textsf{NP}$-完全理论的起点。
 
 ### SAT 问题
 
