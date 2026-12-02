@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="466" viewBox="0 0 720 466" role="img" aria-labelledby="title description">
+  <title id="title">时间与空间复杂性类的包含关系</title>
+  <desc id="description">TIME(t(n)) 分别包含于 NTIME(t(n)) 和 SPACE(t(n))。两者都包含于 NSPACE(t(n))，后者包含于 TIME(2 的 O(t(n)) 次方)。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 12 6 L 0 12 Z" fill="#71859b"/>
+    </marker>
+    <style>
+      .edge { fill: none; stroke: #71859b; stroke-width: 2.4; marker-end: url(#arrow); }
+      .node { fill: #eaf2fc; stroke: #628bb9; stroke-width: 1.8; }
+      .label { font-family: Inter, "Segoe UI", Arial, sans-serif; fill: #2b5d8d; font-size: 31px; font-weight: 600; text-anchor: middle; }
+      .sup { font-size: 19px; }
+    </style>
+  </defs>
+
+  <rect width="720" height="466" rx="24" fill="#fff"/>
+  <rect x="18" y="18" width="684" height="430" rx="20" fill="#f8fafc" stroke="#d9e1ea" stroke-width="2"/>
+
+  <g class="edge">
+    <path d="M 360 150 V 110"/>
+    <path d="M 240 255 L 316 209"/>
+    <path d="M 480 255 L 404 209"/>
+    <path d="M 316 361 L 240 315"/>
+    <path d="M 404 361 L 480 315"/>
+  </g>
+
+  <g class="node">
+    <rect x="216" y="48" width="288" height="60" rx="12"/>
+    <rect x="230" y="150" width="260" height="58" rx="12" fill="#dbeaf9"/>
+    <rect x="58" y="255" width="248" height="59" rx="12"/>
+    <rect x="414" y="255" width="248" height="59" rx="12"/>
+    <rect x="236" y="361" width="248" height="58" rx="12"/>
+  </g>
+
+  <g class="label">
+    <text x="360" y="92">TIME(2<tspan class="sup" dy="-15">O(t(n))</tspan><tspan dy="15">)</tspan></text>
+    <text x="360" y="190">NSPACE(t(n))</text>
+    <text x="182" y="295">NTIME(t(n))</text>
+    <text x="538" y="295">SPACE(t(n))</text>
+    <text x="360" y="401">TIME(t(n))</text>
+  </g>
+</svg>

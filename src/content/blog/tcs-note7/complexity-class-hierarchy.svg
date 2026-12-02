@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="608" viewBox="0 0 780 608" role="img" aria-labelledby="title description">
+  <title id="title">复杂性类的包含关系</title>
+  <desc id="description">正则语言严格包含于 L。L 包含于 NL，NL 等于 coNL。NL 包含于 P，P 包含于 NP 与 coNP 的交集。NP 和 coNP 都包含于 PSPACE，PSPACE 等于 NPSPACE 和 coNPSPACE，并包含于 EXP。右侧括线标出 L 严格包含于 PSPACE 及 P 严格包含于 EXP。CFL 包含正则语言且严格包含于 P，是否超出 L 或 NL 仍未知。</desc>
+  <defs>
+    <style>
+      .label { font-family: Inter, "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; fill: #2b5d8d; font-size: 27px; font-weight: 600; }
+      .boundary { fill: none; stroke: #8fa9c2; stroke-width: 1.8; }
+      .warm { fill: #8b531b; }
+      .cfl { fill: none; stroke: #b37c38; stroke-width: 2.1; }
+      .strict { fill: none; stroke: #ad721f; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect width="780" height="608" rx="24" fill="#fff"/>
+  <rect x="18" y="18" width="744" height="572" rx="20" fill="#f8fafc" stroke="#d9e1ea" stroke-width="2"/>
+
+  <rect x="54" y="60" width="396" height="496" fill="#eef4fb"/>
+  <rect x="54" y="128" width="396" height="428" fill="#f7fbff"/>
+  <path d="M 54 166 C 192 175 307 258 450 272 V 286 H 54 Z" fill="#bcd8f1" fill-opacity=".48"/>
+  <path d="M 450 166 C 312 175 197 258 54 272 V 286 H 450 Z" fill="#ced4ed" fill-opacity=".58"/>
+  <path class="boundary" d="M 54 166 C 192 175 307 258 450 272 M 450 166 C 312 175 197 258 54 272"/>
+
+  <rect x="54" y="286" width="396" height="270" fill="#eaf2fc"/>
+  <rect x="54" y="365" width="396" height="191" fill="#e0edfa"/>
+  <rect x="54" y="446" width="396" height="110" fill="#d8e7f8"/>
+
+  <path d="M 170 446 C 202 406 204 319 258 319 C 312 319 316 406 346 446 Z" fill="#faeacb" fill-opacity=".48"/>
+  <path d="M 54 498 C 101 498 139 483 170 446 H 346 C 377 483 414 498 450 498 V 556 H 54 Z" fill="#faeacb"/>
+  <rect x="54" y="516" width="396" height="40" fill="#f5dcaf"/>
+
+  <path class="boundary" d="M 54 128 H 450 M 54 286 H 450 M 54 365 H 450 M 54 446 H 450 M 54 516 H 450"/>
+  <path class="cfl" d="M 54 498 C 101 498 139 483 170 446 M 346 446 C 377 483 414 498 450 498"/>
+  <path class="cfl" stroke-dasharray="6 6" d="M 170 446 C 202 406 204 319 258 319 C 312 319 316 406 346 446"/>
+  <rect class="boundary" x="54" y="60" width="396" height="496"/>
+
+  <g class="label">
+    <text x="476" y="69">EXP</text>
+    <text x="476" y="137" font-size="22">PSPACE = NPSPACE</text>
+    <text x="476" y="164" font-size="22">= coNPSPACE</text>
+    <text x="94" y="235" text-anchor="middle">NP</text>
+    <text x="404" y="235" text-anchor="middle">coNP</text>
+    <text x="252" y="263" text-anchor="middle" font-size="22">NP ∩ coNP</text>
+    <text x="476" y="295">P</text>
+    <text x="476" y="374">NL = coNL</text>
+    <text x="476" y="455">L</text>
+    <text x="476" y="546">正则语言</text>
+    <text class="warm" x="258" y="487" text-anchor="middle">CFL</text>
+  </g>
+
+  <g class="strict">
+    <path d="M 538 60 H 722 Q 736 60 736 74 V 272 Q 736 286 722 286 H 525"/>
+    <path d="M 695 128 H 700 Q 710 128 710 138 V 280 M 710 292 V 432 Q 710 446 696 446 H 514"/>
+  </g>
+  <g fill="#f8fafc">
+    <circle cx="736" cy="186" r="15"/>
+    <circle cx="710" cy="355" r="15"/>
+  </g>
+  <g class="label warm" text-anchor="middle">
+    <text x="736" y="195">⊊</text>
+    <text x="710" y="364">⊊</text>
+  </g>
+</svg>

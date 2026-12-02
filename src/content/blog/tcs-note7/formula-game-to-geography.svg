@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1166" height="780" viewBox="0 0 1166 780" role="img" aria-labelledby="title description">
+  <title id="title">从公式博弈到广义地理学游戏的归约构造</title>
+  <desc id="description">左侧三个菱形依次从 b₁、b₂、b₃ 出发选择变量取值。第三个菱形的汇合点通往右侧的 c。c 指向两个子句顶点，每个子句顶点指向它包含的三个文字，文字再指向左侧相应的赋值顶点。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="13" markerHeight="13" refX="12" refY="6.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 13 6.5 L 0 13 Z" fill="#597998"/>
+    </marker>
+    <marker id="literal-arrow" markerWidth="13" markerHeight="13" refX="12" refY="6.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 13 6.5 L 0 13 Z" fill="#788da2"/>
+    </marker>
+    <style>
+      .edge, .redirect { fill: none; stroke-linecap: round; }
+      .edge { stroke: #597998; stroke-width: 2.6; marker-end: url(#arrow); }
+      .redirect { stroke: #788da2; stroke-width: 2.5; marker-end: url(#literal-arrow); }
+      .assignment { fill: #eaf2fc; stroke: #628bb9; stroke-width: 2.3; }
+      .clause { fill: #faeacb; stroke: #b17b39; stroke-width: 2.3; }
+      .label { font: 600 36px Inter, "Segoe UI", sans-serif; fill: #2b5d8d; }
+      .clause-label { fill: #8b531b; }
+    </style>
+  </defs>
+
+  <rect width="1166" height="780" rx="24" fill="#fff"/>
+  <rect x="18" y="18" width="1130" height="744" rx="20" fill="#f8fafc" stroke="#d9e1ea" stroke-width="2"/>
+
+  <g transform="translate(0 16)">
+    <g class="redirect">
+      <path d="M 617 88 C 523 66 423 36 353 55 C 277 75 229 156 131 124"/>
+      <path d="M 620 269 C 528 354 378 489 287 558 C 242 592 197 610 131 596"/>
+      <path d="M 619.3 183.4 L 379.2 348"/>
+      <path d="M 621.8 431.9 L 376.1 132.4"/>
+      <path d="M 619 518 L 379.5 365.6"/>
+      <path d="M 617 608.3 L 382 595.8"/>
+    </g>
+
+    <g class="edge">
+      <path d="M 240 11 V 34"/>
+      <path d="M 228.6 56.3 L 128 112.2"/>
+      <path d="M 251.4 56.3 L 352 112.2"/>
+      <path d="M 125.4 126.3 L 226 182.2"/>
+      <path d="M 354.6 126.3 L 254 182.2"/>
+      <path d="M 240 203 L 240 272"/>
+      <path d="M 228.6 294.2 L 128 349.3"/>
+      <path d="M 251.4 294.2 L 352 349.3"/>
+      <path d="M 125.4 363.3 L 226 419.2"/>
+      <path d="M 354.6 363.3 L 254 419.2"/>
+      <path d="M 240 440 L 240 509"/>
+      <path d="M 228.6 531.3 L 128 587.2"/>
+      <path d="M 251.4 531.3 L 352 587.2"/>
+      <path d="M 125.4 601.3 L 226 657.2"/>
+      <path d="M 354.6 601.3 L 254 657.2"/>
+      <path d="M 240 678 C 234 724 281 733 390 733 C 831 737 1019 674 1047 374"/>
+      <path d="M 1038.8 348.9 L 852.5 200"/>
+      <path d="M 1039.2 365.5 L 852.1 528.5"/>
+      <path d="M 828.2 184.5 L 644.5 98.8"/>
+      <path d="M 827 189.1 L 646 177.1"/>
+      <path d="M 827.7 194.1 L 645.2 254.9"/>
+      <path d="M 828.2 533.5 L 644.5 448.7"/>
+      <path d="M 827 538.1 L 646 526.1"/>
+      <path d="M 827.7 543.1 L 645.2 603.9"/>
+    </g>
+
+    <g class="assignment">
+      <circle cx="240" cy="50" r="13"/>
+      <circle cx="114" cy="120" r="13"/>
+      <circle cx="366" cy="120" r="13"/>
+      <circle cx="240" cy="190" r="13"/>
+      <circle cx="240" cy="288" r="13"/>
+      <circle cx="114" cy="357" r="13"/>
+      <circle cx="366" cy="357" r="13"/>
+      <circle cx="240" cy="427" r="13"/>
+      <circle cx="240" cy="525" r="13"/>
+      <circle cx="114" cy="595" r="13"/>
+      <circle cx="366" cy="595" r="13"/>
+      <circle cx="240" cy="665" r="13"/>
+    </g>
+    <g class="clause">
+      <circle cx="1049" cy="357" r="13"/>
+      <circle cx="840" cy="190" r="13"/>
+      <circle cx="840" cy="539" r="13"/>
+      <circle cx="630" cy="92" r="13"/>
+      <circle cx="630" cy="176" r="13"/>
+      <circle cx="630" cy="260" r="13"/>
+      <circle cx="630" cy="442" r="13"/>
+      <circle cx="630" cy="525" r="13"/>
+      <circle cx="630" cy="609" r="13"/>
+    </g>
+
+    <g class="label" text-anchor="end">
+      <text x="216" y="55">b = b₁</text>
+      <text x="216" y="293">b₂</text>
+      <text x="216" y="530">b₃</text>
+      <text x="88" y="131">x₁</text>
+      <text x="88" y="368">x₂</text>
+      <text x="88" y="606">x₃</text>
+    </g>
+    <g class="label clause-label" text-anchor="middle">
+      <text x="654" y="64">x₁</text>
+      <text x="654" y="148">¬x₂</text>
+      <text x="654" y="232">x₃</text>
+      <text x="654" y="414">¬x₁</text>
+      <text x="654" y="497">¬x₂</text>
+      <text x="654" y="581">¬x₃</text>
+      <text x="840" y="158">c₁</text>
+      <text x="840" y="507">c₂</text>
+      <text x="1090" y="368">c</text>
+    </g>
+  </g>
+</svg>
