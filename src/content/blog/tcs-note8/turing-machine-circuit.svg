@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="488" viewBox="0 0 1240 488" role="img" aria-label="图灵机在输入 0010 上的画面与局部转移电路">
+  <defs>
+    <style>
+      text { font-family: Inter, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #2b5d8d; font-size: 22px; font-weight: 600; }
+      .math { font-family: Inter, "Segoe UI", sans-serif; }
+      .caption { font-size: 21px; }
+      .grid, .wire, .callout { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .grid { stroke: #9fb6cc; stroke-width: 1.8; }
+      .wire { stroke: #628bb9; stroke-width: 2; }
+      .callout { stroke: #71859b; stroke-width: 1.8; }
+      .node { fill: #fff; stroke: #628bb9; stroke-width: 1.8; }
+      .gate { fill: #eaf2fc; stroke: #628bb9; stroke-width: 1.8; }
+      .selected { fill: #faeacb; stroke: #b88242; stroke-width: 1.8; }
+      .warm-text { fill: #8b531b; }
+      .dot { fill: #71859b; }
+    </style>
+    <circle id="light" r="15"/>
+    <circle id="gate" r="17"/>
+    <g id="vertical-dots" class="dot">
+      <circle cy="-10" r="2.2"/><circle r="2.2"/><circle cy="10" r="2.2"/>
+    </g>
+  </defs>
+
+  <rect width="1240" height="488" rx="24" fill="#fff"/>
+  <g fill="#f8fafc" stroke="#d9e1ea" stroke-width="2">
+    <rect x="12" y="12" width="700" height="464" rx="20"/>
+    <rect x="724" y="12" width="504" height="464" rx="20"/>
+  </g>
+
+  <g>
+    <rect x="143" y="60" width="416" height="366" fill="#fff"/>
+    <path d="M 143 60 H 559 V 98 H 143 Z" fill="#eaf2fc"/>
+    <path d="M 143 60 H 183 V 98 H 143 Z M 143 390 H 183 V 426 H 143 Z" fill="#faeacb"/>
+    <path class="grid" d="M 143 60 H 559 V 426 H 143 Z
+      M 143 98 H 559 M 143 134 H 559 M 143 170 H 559
+      M 143 206 H 258 M 143 242 H 258 M 143 390 H 240
+      M 183 60 V 426 M 219 60 V 426 M 255 60 V 426
+      M 291 60 V 186 M 327 60 V 178 M 363 60 V 178 M 399 60 V 178 M 435 60 V 178
+      M 463 98 V 178 M 491 98 V 178 M 519 60 V 186"/>
+
+    <g text-anchor="middle" class="math">
+      <text x="163" y="47">1</text><text x="201" y="47">2</text><text x="237" y="47">3</text>
+      <text x="539" y="47">t(n)</text>
+      <text x="163" y="86" class="warm-text">q₀0</text>
+      <text x="201" y="86">0</text><text x="237" y="86">1</text><text x="273" y="86">0</text>
+      <text x="309" y="86">⊔</text><text x="345" y="86">⊔</text>
+      <text x="381" y="86">⊔</text><text x="417" y="86">⊔</text>
+      <text x="477" y="86">⋯</text><text x="539" y="86">⊔</text>
+    </g>
+
+    <path class="callout" d="M 117 92 C 129 92 127 78 140 78 M 116 381 C 141 381 119 406 140 407"/>
+    <text x="27" y="99" class="math">cell[1,1]</text>
+    <text x="24" y="376" class="math" style="font-size: 18px">cell[t(n),1]</text>
+    <text x="24" y="405" style="font-size: 18px">（接受位置）</text>
+    <text x="575" y="87">起始格局</text>
+    <text x="575" y="124">第二个格局</text>
+    <use href="#vertical-dots" x="505" y="226"/>
+    <use href="#vertical-dots" x="597" y="252"/>
+    <text x="575" y="415" style="font-size: 20px">第t(n)个格局</text>
+
+    <path d="M 338 284 H 464 V 322 H 422 V 360 H 380 V 322 H 338 Z" class="selected"/>
+    <path class="grid" d="M 380 284 V 322 M 422 284 V 322 M 338 322 H 464"/>
+    <g text-anchor="middle" class="math warm-text">
+      <text x="359" y="310">0</text><text x="401" y="310">0</text>
+      <text x="443" y="310">1</text><text x="401" y="348">0</text>
+    </g>
+
+    <text class="caption" x="362" y="458" text-anchor="middle">M 在输入 0010 上的画面</text>
+  </g>
+
+  <g>
+    <path d="M 744 60 H 1208 V 277 H 1054 V 438 H 899 V 277 H 744 Z" fill="#fff"/>
+    <path class="grid" d="M 744 60 H 1208 V 277 H 744 Z M 899 60 V 438 H 1054 V 60"/>
+
+    <g class="wire">
+      <path d="M 768 105 C 768 149 840 142 849 176"/>
+      <path d="M 923 105 C 918 133 861 141 854 176"/>
+      <path d="M 1121 105 C 1110 140 868 129 859 175"/>
+      <path d="M 850 207 C 852 229 900 221 912 237"/>
+      <path d="M 923 207 V 228"/>
+      <path d="M 1010 207 C 1008 226 949 223 934 237"/>
+      <path d="M 923 261 V 294"/>
+      <path d="M 907 166 L 914 178 M 923 163 V 174 M 939 166 L 932 178
+               M 994 166 L 1001 178 M 1010 163 V 174 M 1026 166 L 1019 178"/>
+    </g>
+
+    <g class="node">
+      <use href="#light" x="802" y="90"/><use href="#light" x="875" y="90"/>
+      <use href="#light" x="957" y="90"/><use href="#light" x="1030" y="90"/>
+      <use href="#light" x="1078" y="90"/><use href="#light" x="1184" y="90"/>
+      <use href="#light" x="957" y="309"/><use href="#light" x="1030" y="309"/>
+    </g>
+    <g class="selected">
+      <use href="#light" x="768" y="90"/><use href="#light" x="923" y="90"/>
+      <use href="#light" x="1121" y="90"/><use href="#light" x="923" y="309"/>
+      <use href="#gate" x="850" y="191"/><use href="#gate" x="923" y="245"/>
+    </g>
+    <g class="gate">
+      <use href="#gate" x="923" y="191"/><use href="#gate" x="1010" y="191"/>
+    </g>
+
+    <g text-anchor="middle" class="math">
+      <text x="768" y="98" class="warm-text">0</text><text x="802" y="98">1</text>
+      <text x="923" y="98" class="warm-text">0</text><text x="957" y="98">1</text>
+      <text x="994" y="98">⋯</text><text x="1078" y="98">0</text>
+      <text x="1121" y="98" class="warm-text">1</text><text x="1153" y="98">⋯</text>
+      <text x="850" y="199" class="warm-text">∧</text><text x="923" y="199">∧</text>
+      <text x="966" y="199">⋯</text><text x="1010" y="199">∧</text>
+      <text x="923" y="253" class="warm-text">∨</text>
+      <text x="923" y="317" class="warm-text">0</text><text x="957" y="317">1</text>
+      <text x="994" y="317">⋯</text>
+    </g>
+  </g>
+</svg>
