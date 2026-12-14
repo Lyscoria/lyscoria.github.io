@@ -5,7 +5,7 @@ description: 'TCS 个人笔记摘录'
 tags:
   - 'TCS'
   - '数学'
-heroImage: { src: '../tcs-note4/yuuki2.jpg', color: '#B4C6DA' }
+heroImage: { src: './yuuki2.jpg', color: '#B4C6DA' }
 language: '中文'
 ---
 
