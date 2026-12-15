@@ -176,7 +176,7 @@ $$
 U = \{ 1^n \mid \text{第 } n \text{ 台图灵机 } M_n \text{ 在 } \varepsilon \text{ 上停机} \}
 $$
 
-只需要提供长度为 $1$ 的建议：如果 $M_n$ 在 $\varepsilon$ 上停机，则建议为 $1$，否则为 $0$，就能轻易解决这个问题。但是，$\textsf{NP} \subseteq \textsf{P/poly}$ 是 open 的，如果能找到无法用多项式规模电路计算的 $\textsf{NP}$ 问题，也就证明了 $\textsf{P} \neq \textsf{NP}$。然而，虽然受限制的电路的复杂性有许多成果，一般电路的复杂性下界至今没有较好的突破。此外，之前学习可计算性时介绍过的 Kleene 谱系在计算复杂性理论中可以推广为多项式层级 $\textsf{PH}$，也是由 $\Sigma_1^P, \Pi_1^P, \Sigma_2^P, \Pi_2^P\dots$ 等等构成的层次结构，著名的 Karp-Lipton 定理表明，如果 $\textsf{NP} \subseteq \textsf{P/poly}$，那么整个多项式层级会直接塌方到第二层：
+只需要提供长度为 $1$ 的建议：如果 $M_n$ 在 $\varepsilon$ 上停机，则建议为 $1$，否则为 $0$，就能轻易解决这个问题。但是，$\textsf{NP} \subseteq \textsf{P/poly}$ 是 open 的，如果能找到无法用多项式规模电路计算的 $\textsf{NP}$ 问题，也就证明了 $\textsf{P} \neq \textsf{NP}$。然而，虽然受限制的电路的复杂性有许多成果，一般电路的复杂性下界至今没有较好的突破。此外，之前学习可计算性时介绍过的 Kleene 谱系在计算复杂性理论中可以推广为多项式层级 $\textsf{PH}$，也是由 $\Sigma_1^P, \Pi_1^P, \Sigma_2^P, \Pi_2^P\dots$ 等等构成的层次结构，区别是 Kleene 谱系是层与层之间严格包含的无穷层级，但是我们尚不知道多项式层级是否是无穷层级。著名的 Karp-Lipton 定理表明，如果 $\textsf{NP} \subseteq \textsf{P/poly}$，那么整个多项式层级就等于它的第二层：
 $$
 \textsf{NP} \subseteq \textsf{P/poly} \Rightarrow \textsf{PH} = \Sigma_2^P
 $$
